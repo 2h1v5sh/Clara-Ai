@@ -1,0 +1,45 @@
+{
+  "account_id": "ACC-CD4AE90D",
+  "source": "demo",
+  "version": "v2",
+  "extracted_at": "2026-03-03T17:53:06.800736+00:00",
+  "source_file": "demo_005_sentinel_hvac.txt",
+  "company_name": "Sentinel HVAC and Fire",
+  "business_hours": {
+    "days": "Monday through Friday",
+    "start": "7am",
+    "end": "4pm",
+    "timezone": "MST"
+  },
+  "office_address": null,
+  "services_supported": [
+    "fire suppression",
+    "HVAC",
+    "fire alarm"
+  ],
+  "emergency_definition": [
+    "fire alarm",
+    "fire suppression",
+    "smoke",
+    "emergency"
+  ],
+  "emergency_routing_rules": {
+    "emergency": [
+      "602-444-7777",
+      "602-444-7778",
+      "602-444-9999"
+    ],
+    "non_emergency": "Collect details and schedule callback during business hours"
+  },
+  "non_emergency_routing_rules": "Collect details and schedule callback during business hours",
+  "call_transfer_rules": {
+    "timeout_seconds": 60,
+    "retries": 1,
+    "message_on_fail": "I was unable to reach our on-call team. Please stay on the line and I will make sure someone follows up with you immediately."
+  },
+  "integration_constraints": [],
+  "after_hours_flow_summary": null,
+  "office_hours_flow_summary": null,
+  "questions_or_unknowns": [],
+  "notes": "v2 merged from demo + onboarding: onboard_005_sentinel_hvac.txt"
+}

@@ -1,0 +1,15 @@
+[Demo Call - Peak Fire Protection]
+Sales Rep: Tell me about your business.
+Mike Henley: We are Peak Fire Protection in Austin Texas. Fire suppression, sprinkler installation and inspection, alarm monitoring for commercial properties.
+Sales Rep: Business hours?
+Mike: Monday through Friday, 7am to 5pm Central time. Emergency on-call technician after hours.
+Sales Rep: After hours emergencies?
+Mike: Sprinkler leaks, fire alarm triggers, suppression system failures go straight to on-call tech Dave at 512-889-4401. Backup is Lisa at 512-889-4402.
+Sales Rep: Non-emergency after hours?
+Mike: Collect info and call back next business day. Inspection scheduling, extinguisher service.
+Sales Rep: Field service software?
+Mike: ServiceTrade. Important: never create sprinkler jobs in ServiceTrade automatically. Operations manager handles those manually.
+Sales Rep: Office address?
+Mike: 3201 Bee Cave Road Suite 150 Austin TX 78746.
+Sales Rep: Transfer failure timeout is 60 seconds then Clara collects name number and address and assures callback.
+Mike: Perfect, we are interested in moving forward.

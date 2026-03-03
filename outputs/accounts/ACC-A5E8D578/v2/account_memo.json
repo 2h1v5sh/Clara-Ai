@@ -1,0 +1,40 @@
+{
+  "account_id": "ACC-A5E8D578",
+  "source": "onboarding",
+  "version": "v2",
+  "extracted_at": "2026-03-03T17:53:06.809555+00:00",
+  "source_file": "onboard_002_guardian_alarm.txt",
+  "company_name": "Denver's most trusted alarm company. Just add a professional tagline",
+  "business_hours": {
+    "days": "Monday through Friday",
+    "start": "8am",
+    "end": "6pm",
+    "timezone": "Mountain"
+  },
+  "office_address": null,
+  "services_supported": [],
+  "emergency_definition": [
+    "emergency"
+  ],
+  "emergency_routing_rules": {
+    "emergency": [
+      "720-555-0101",
+      "720-555-0102",
+      "720-555-0103"
+    ],
+    "non_emergency": "Collect details and schedule callback during business hours"
+  },
+  "non_emergency_routing_rules": "Collect details and schedule callback during business hours",
+  "call_transfer_rules": {
+    "timeout_seconds": 60,
+    "retries": 1,
+    "message_on_fail": "I was unable to reach our on-call team. Please stay on the line and I will make sure someone follows up with you immediately."
+  },
+  "integration_constraints": [],
+  "after_hours_flow_summary": null,
+  "office_hours_flow_summary": null,
+  "questions_or_unknowns": [
+    "Missing: services_supported"
+  ],
+  "notes": "Rule-based extraction from onboarding call."
+}

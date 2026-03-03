@@ -1,0 +1,46 @@
+{
+  "account_id": "ACC-5C9091C8",
+  "source": "demo",
+  "version": "v2",
+  "extracted_at": "2026-03-03T17:53:06.797956+00:00",
+  "source_file": "demo_004_integrity_fire.txt",
+  "company_name": "Integrity Fire",
+  "business_hours": {
+    "days": "Monday through Friday",
+    "start": "8am",
+    "end": "5pm",
+    "timezone": "Central"
+  },
+  "office_address": null,
+  "services_supported": [
+    "sprinkler",
+    "fire alarm"
+  ],
+  "emergency_definition": [
+    "sprinkler",
+    "fire alarm",
+    "smoke",
+    "emergency"
+  ],
+  "emergency_routing_rules": {
+    "emergency": [
+      "214-900-3300",
+      "214-900-3399",
+      "214-900-3310"
+    ],
+    "non_emergency": "Collect details and schedule callback during business hours"
+  },
+  "non_emergency_routing_rules": "Collect details and schedule callback during business hours",
+  "call_transfer_rules": {
+    "timeout_seconds": 60,
+    "retries": 1,
+    "message_on_fail": "I was unable to reach our on-call team. Please stay on the line and I will make sure someone follows up with you immediately."
+  },
+  "integration_constraints": [
+    "ServiceTrade constraint: do not create alarm panel trouble tickets automatically?\nSandra: Correct."
+  ],
+  "after_hours_flow_summary": null,
+  "office_hours_flow_summary": null,
+  "questions_or_unknowns": [],
+  "notes": "v2 merged from demo + onboarding: onboard_004_integrity_fire.txt"
+}

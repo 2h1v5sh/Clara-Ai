@@ -1,0 +1,12 @@
+[Demo Call - Integrity Fire and Safety]
+Sales Rep: Introduce your business please.
+Sandra Kim: Integrity Fire and Safety, Dallas Texas. We service fire alarm systems, sprinkler systems, and do AHJ compliance inspections.
+Sales Rep: Hours of operation?
+Sandra: Standard office hours are Monday through Friday 8am to 5pm Central. We do have an answering service but they just leave voicemails and we lose calls.
+Sales Rep: Emergencies?
+Sandra: Active sprinkler discharge, fire alarm panel in trouble mode, audible alarm sounding. Those need to reach our on-call immediately. That is Ramon, 214-900-3300. Backup is the on-call rotation line 214-900-3399.
+Sales Rep: Any integration systems?
+Sandra: We use ServiceTrade. Sprinkler jobs are fine to log but we do not want alarm panel trouble tickets created automatically, those require AHJ review first.
+Sales Rep: Office address?
+Sandra: 9900 Main Street Suite 400 Dallas TX 75243.
+Sandra: Our biggest pain point is we miss emergency calls after 5pm. That is what we are trying to fix.

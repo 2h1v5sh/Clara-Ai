@@ -1,0 +1,19 @@
+[Onboarding Call - Sentinel HVAC and Fire]
+Specialist: Carlos, let us finalize Sentinel configuration.
+Carlos Vega: Ready.
+Specialist: Hours: Monday through Friday 7am to 4pm Arizona MST year round?
+Carlos: Correct. No daylight saving adjustments ever.
+Specialist: Emergency: fire suppression failures and fire alarm activations only, not HVAC?
+Carlos: Yes. But add: if a caller reports visible smoke or flames anywhere in a building, that is always an emergency regardless of system type.
+Specialist: Primary on-call 602-444-7777, secondary 602-444-7778?
+Carlos: Add a third: our after-hours coordination line 602-444-9999. That is a shared line for the whole team.
+Specialist: What about the dispatch email you mentioned?
+Carlos: Remove that. Just use the three phone lines.
+Specialist: Transfer timeout?
+Carlos: 45 seconds.
+Specialist: HVAC after hours non-emergency handling?
+Carlos: Collect name, phone, company name, and a description of the HVAC issue. Confirm callback next business day by 9am Arizona time.
+Specialist: ServiceMax -- no constraints?
+Carlos: Actually add this: do not create HVAC preventive maintenance tickets after hours. Those need to go through our scheduling team only.
+Specialist: Anything else?
+Carlos: Clara should identify herself as the Sentinel HVAC and Fire answering service, not just Clara.

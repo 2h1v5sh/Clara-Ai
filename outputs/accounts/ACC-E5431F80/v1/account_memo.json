@@ -1,0 +1,53 @@
+{
+  "account_id": "ACC-E5431F80",
+  "source": "demo",
+  "version": "v1",
+  "extracted_at": "2026-03-03T17:53:06.754257+00:00",
+  "source_file": "demo_001_peak_fire.txt",
+  "company_name": "Peak Fire Protection",
+  "business_hours": {
+    "days": "Monday through Friday",
+    "start": "7am",
+    "end": "5pm",
+    "timezone": "Central"
+  },
+  "office_address": null,
+  "services_supported": [
+    "fire protection",
+    "fire suppression",
+    "sprinkler",
+    "alarm monitoring",
+    "inspection",
+    "extinguisher",
+    "fire alarm",
+    "suppression system"
+  ],
+  "emergency_definition": [
+    "sprinkler",
+    "leak",
+    "fire alarm",
+    "fire suppression",
+    "emergency",
+    "suppression system"
+  ],
+  "emergency_routing_rules": {
+    "emergency": [
+      "512-889-4401",
+      "512-889-4402"
+    ],
+    "non_emergency": "Collect details and schedule callback during business hours"
+  },
+  "non_emergency_routing_rules": "Collect details and schedule callback during business hours",
+  "call_transfer_rules": {
+    "timeout_seconds": 60,
+    "retries": 1,
+    "message_on_fail": "I was unable to reach our on-call team. Please stay on the line and I will make sure someone follows up with you immediately."
+  },
+  "integration_constraints": [
+    "never create sprinkler jobs in ServiceTrade"
+  ],
+  "after_hours_flow_summary": null,
+  "office_hours_flow_summary": null,
+  "questions_or_unknowns": [],
+  "notes": "Rule-based extraction from demo call."
+}

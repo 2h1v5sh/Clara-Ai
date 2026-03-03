@@ -1,0 +1,15 @@
+[Demo Call - Blaze Guard Fire Services]
+Sales Rep: Tell me about your company.
+Tom Wilder: Blaze Guard Fire Services, we are in Chicago Illinois. Mainly hood suppression systems for restaurants, fire extinguisher service, and inspection for commercial kitchens.
+Sales Rep: Business hours?
+Tom: Monday through Saturday 7am to 7pm Central time. Sundays we are closed except for real emergencies.
+Sales Rep: What counts as an emergency for you?
+Tom: Active fire suppression discharge, hood system failure, extinguisher missing or discharged in a commercial kitchen -- those are emergencies. I handle those personally, my cell is 312-777-8800.
+Sales Rep: Fallback?
+Tom: My office manager Rachel at 312-777-8801 if I do not pick up within two minutes.
+Sales Rep: Office address?
+Tom: 4455 North Kedzie Avenue Chicago IL 60625.
+Sales Rep: Software systems?
+Tom: We do everything in spreadsheets right now. No software constraints.
+Tom: Can Clara distinguish restaurant calls from office building calls?
+Sales Rep: Yes, Clara can be configured to ask what type of business they are calling from and route accordingly.

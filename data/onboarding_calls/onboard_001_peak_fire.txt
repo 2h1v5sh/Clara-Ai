@@ -1,0 +1,19 @@
+[Onboarding Call - Peak Fire Protection]
+Onboarding Specialist: Let us confirm your final configuration.
+Mike Henley: Sounds good.
+Specialist: Business hours -- Monday through Friday 7am to 5pm Central Standard Time correct?
+Mike: Correct. And add that we observe all federal holidays, office is closed.
+Specialist: Emergency definition?
+Mike: Active sprinkler discharge, fire alarm activation, fire suppression system failure, and also add backflow preventer failure -- we get those occasionally.
+Specialist: Routing: primary Dave at 512-889-4401, backup Lisa at 512-889-4402?
+Mike: Yes. Transfer timeout should be 45 seconds not 60. We want faster escalation.
+Specialist: Transfer fail message?
+Mike: Say: I was unable to reach our on-call technician. Your information has been recorded and a technician will call you back within 15 minutes.
+Specialist: ServiceTrade constraint -- never create sprinkler jobs automatically?
+Mike: Correct. Also add: never create backflow jobs automatically, same reason.
+Specialist: After hours non-emergency?
+Mike: Collect name, phone number, and the service address. Confirm callback next business day before 10am.
+Specialist: Any new contacts or changes?
+Mike: Dave's direct number changed to 512-889-4410. Lisa stays the same.
+Specialist: Got it. Anything else?
+Mike: Just make sure Clara mentions we are a licensed fire protection company when she greets callers.

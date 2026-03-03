@@ -1,0 +1,17 @@
+[Onboarding Call - Integrity Fire and Safety]
+Specialist: Sandra, finalizing Integrity Fire configuration.
+Sandra Kim: Yes.
+Specialist: Hours: Monday through Friday 8am to 5pm Central?
+Sandra: Confirmed. But add that lunch hour 12pm to 1pm calls should still be answered, we had issues with that before.
+Specialist: Emergency triggers: active sprinkler discharge, fire alarm panel trouble, audible alarm?
+Sandra: Add smoke detector activation and elevator recall signal as emergencies too.
+Specialist: Ramon at 214-900-3300, fallback on-call rotation 214-900-3399?
+Sandra: Add a third: our VP of Operations Jason at 214-900-3310 for critical life safety failures only.
+Specialist: ServiceTrade constraint: do not create alarm panel trouble tickets automatically?
+Sandra: Correct. Also add: all new customer accounts must be flagged for manual review before job creation.
+Specialist: Transfer timeout?
+Sandra: 50 seconds. We tried 60 and callers hung up.
+Specialist: Transfer fail message?
+Sandra: Say: I am sorry I was not able to reach our emergency team. Please call 911 if this is a life safety emergency. Otherwise your information has been recorded and our team will call you back promptly.
+Specialist: After hours non-emergency?
+Sandra: Collect name, phone, site address, and a brief description. Confirm callback before noon next business day.

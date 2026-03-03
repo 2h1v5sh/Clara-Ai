@@ -1,0 +1,14 @@
+[Demo Call - Guardian Alarm Systems]
+Sales Rep: Tell me about Guardian Alarm Systems.
+Janet Ross: We are Guardian Alarm Systems out of Denver Colorado. We do commercial alarm monitoring, fire alarm installation, and annual inspection services.
+Sales Rep: Business hours?
+Janet: Monday through Friday 8am to 6pm Mountain Time. We have weekend coverage Saturday 9am to 2pm for urgent service calls.
+Sales Rep: Emergency routing?
+Janet: Fire alarm activations and suppression failures are emergencies. Our dispatcher Mike is at 720-555-0101. If he does not answer, escalate to the manager Sarah at 720-555-0102.
+Sales Rep: Any software constraints?
+Janet: We use a ticketing system called Fieldpoint. No special constraints.
+Sales Rep: Office address?
+Janet: 1800 Larimer Street Suite 300 Denver CO 80202.
+Janet: How does Clara handle multiple calls at once?
+Sales Rep: Clara handles concurrent calls independently, each with their own routing logic.
+Janet: Great. The Denver market is competitive, we need reliable after-hours coverage.

@@ -1,0 +1,123 @@
+2026-03-03 17:48:09,443 [INFO] [A] demo_001_peak_fire.txt
+2026-03-03 17:48:09,447 [INFO]   Saved: outputs/accounts/ACC-E5431F80/v1/account_memo.json
+2026-03-03 17:48:09,448 [INFO]   Saved: outputs/accounts/ACC-E5431F80/v1/agent_spec.json
+2026-03-03 17:48:09,448 [INFO]   Saved: outputs/accounts/ACC-E5431F80/v1/task.json
+2026-03-03 17:48:09,448 [INFO] [A] DONE ACC-E5431F80 (Peak Fire Protection)
+2026-03-03 17:48:09,448 [INFO] [A] demo_002_guardian_alarm.txt
+2026-03-03 17:48:09,450 [INFO]   Saved: outputs/accounts/ACC-7290EEFF/v1/account_memo.json
+2026-03-03 17:48:09,450 [INFO]   Saved: outputs/accounts/ACC-7290EEFF/v1/agent_spec.json
+2026-03-03 17:48:09,451 [INFO]   Saved: outputs/accounts/ACC-7290EEFF/v1/task.json
+2026-03-03 17:48:09,451 [INFO] [A] DONE ACC-7290EEFF (Fieldpoint. No special constraints)
+2026-03-03 17:48:09,451 [INFO] [A] demo_003_blaze_guard.txt
+2026-03-03 17:48:09,453 [INFO]   Saved: outputs/accounts/ACC-6F45A94E/v1/account_memo.json
+2026-03-03 17:48:09,453 [INFO]   Saved: outputs/accounts/ACC-6F45A94E/v1/agent_spec.json
+2026-03-03 17:48:09,454 [INFO]   Saved: outputs/accounts/ACC-6F45A94E/v1/task.json
+2026-03-03 17:48:09,454 [INFO] [A] DONE ACC-6F45A94E (Blaze Guard Fire Services)
+2026-03-03 17:48:09,454 [INFO] [A] demo_004_integrity_fire.txt
+2026-03-03 17:48:09,456 [INFO]   Saved: outputs/accounts/ACC-5C9091C8/v1/account_memo.json
+2026-03-03 17:48:09,457 [INFO]   Saved: outputs/accounts/ACC-5C9091C8/v1/agent_spec.json
+2026-03-03 17:48:09,457 [INFO]   Saved: outputs/accounts/ACC-5C9091C8/v1/task.json
+2026-03-03 17:48:09,458 [INFO] [A] DONE ACC-5C9091C8 (Integrity Fire)
+2026-03-03 17:48:09,458 [INFO] [A] demo_005_sentinel_hvac.txt
+2026-03-03 17:48:09,459 [INFO]   Saved: outputs/accounts/ACC-CD4AE90D/v1/account_memo.json
+2026-03-03 17:48:09,460 [INFO]   Saved: outputs/accounts/ACC-CD4AE90D/v1/agent_spec.json
+2026-03-03 17:48:09,461 [INFO]   Saved: outputs/accounts/ACC-CD4AE90D/v1/task.json
+2026-03-03 17:48:09,461 [INFO] [A] DONE ACC-CD4AE90D (Sentinel HVAC and Fire)
+2026-03-03 17:48:09,461 [INFO]   Saved: outputs/run_summary.json
+2026-03-03 17:48:13,648 [INFO] [B] onboard_001_peak_fire.txt
+2026-03-03 17:48:13,653 [INFO]   Saved: outputs/accounts/ACC-E5431F80/v2/account_memo.json
+2026-03-03 17:48:13,654 [INFO]   Saved: outputs/accounts/ACC-E5431F80/v2/agent_spec.json
+2026-03-03 17:48:13,655 [INFO]   Saved: outputs/accounts/ACC-E5431F80/v2/changes.json
+2026-03-03 17:48:13,656 [INFO]   Saved: changelog/ACC-E5431F80_changes.json
+2026-03-03 17:48:13,657 [INFO]   Saved: outputs/accounts/ACC-E5431F80/v1/task.json
+2026-03-03 17:48:13,657 [INFO] [B] DONE ACC-E5431F80 (Peak Fire Protection)
+2026-03-03 17:48:13,657 [INFO] [B] onboard_002_guardian_alarm.txt
+2026-03-03 17:48:13,658 [WARNING]   No v1 found for ACC-A5E8D578
+2026-03-03 17:48:13,659 [INFO]   Saved: outputs/accounts/ACC-A5E8D578/v2/account_memo.json
+2026-03-03 17:48:13,660 [INFO]   Saved: outputs/accounts/ACC-A5E8D578/v2/agent_spec.json
+2026-03-03 17:48:13,661 [INFO]   Saved: outputs/accounts/ACC-A5E8D578/v2/changes.json
+2026-03-03 17:48:13,662 [INFO]   Saved: changelog/ACC-A5E8D578_changes.json
+2026-03-03 17:48:13,662 [INFO] [B] DONE ACC-A5E8D578 (Denver's most trusted alarm company. Just add a professional tagline)
+2026-03-03 17:48:13,662 [INFO] [B] onboard_003_blaze_guard.txt
+2026-03-03 17:48:13,664 [INFO]   Saved: outputs/accounts/ACC-6F45A94E/v2/account_memo.json
+2026-03-03 17:48:13,696 [INFO]   Saved: outputs/accounts/ACC-6F45A94E/v2/agent_spec.json
+2026-03-03 17:48:13,697 [INFO]   Saved: outputs/accounts/ACC-6F45A94E/v2/changes.json
+2026-03-03 17:48:13,698 [INFO]   Saved: changelog/ACC-6F45A94E_changes.json
+2026-03-03 17:48:13,699 [INFO]   Saved: outputs/accounts/ACC-6F45A94E/v1/task.json
+2026-03-03 17:48:13,699 [INFO] [B] DONE ACC-6F45A94E (Blaze Guard Fire Services)
+2026-03-03 17:48:13,699 [INFO] [B] onboard_004_integrity_fire.txt
+2026-03-03 17:48:13,701 [INFO]   Saved: outputs/accounts/ACC-5C9091C8/v2/account_memo.json
+2026-03-03 17:48:13,701 [INFO]   Saved: outputs/accounts/ACC-5C9091C8/v2/agent_spec.json
+2026-03-03 17:48:13,702 [INFO]   Saved: outputs/accounts/ACC-5C9091C8/v2/changes.json
+2026-03-03 17:48:13,703 [INFO]   Saved: changelog/ACC-5C9091C8_changes.json
+2026-03-03 17:48:13,704 [INFO]   Saved: outputs/accounts/ACC-5C9091C8/v1/task.json
+2026-03-03 17:48:13,704 [INFO] [B] DONE ACC-5C9091C8 (Integrity Fire)
+2026-03-03 17:48:13,704 [INFO] [B] onboard_005_sentinel_hvac.txt
+2026-03-03 17:48:13,706 [INFO]   Saved: outputs/accounts/ACC-CD4AE90D/v2/account_memo.json
+2026-03-03 17:48:13,707 [INFO]   Saved: outputs/accounts/ACC-CD4AE90D/v2/agent_spec.json
+2026-03-03 17:48:13,708 [INFO]   Saved: outputs/accounts/ACC-CD4AE90D/v2/changes.json
+2026-03-03 17:48:13,708 [INFO]   Saved: changelog/ACC-CD4AE90D_changes.json
+2026-03-03 17:48:13,709 [INFO]   Saved: outputs/accounts/ACC-CD4AE90D/v1/task.json
+2026-03-03 17:48:13,709 [INFO] [B] DONE ACC-CD4AE90D (Sentinel HVAC and Fire)
+2026-03-03 17:48:13,710 [INFO]   Saved: outputs/run_summary.json
+2026-03-03 17:53:06,751 [INFO] [A] demo_001_peak_fire.txt
+2026-03-03 17:53:06,755 [INFO]   Saved: outputs/accounts/ACC-E5431F80/v1/account_memo.json
+2026-03-03 17:53:06,755 [INFO]   Saved: outputs/accounts/ACC-E5431F80/v1/agent_spec.json
+2026-03-03 17:53:06,756 [INFO]   Saved: outputs/accounts/ACC-E5431F80/v1/task.json
+2026-03-03 17:53:06,756 [INFO] [A] DONE ACC-E5431F80 (Peak Fire Protection)
+2026-03-03 17:53:06,756 [INFO] [A] demo_002_guardian_alarm.txt
+2026-03-03 17:53:06,757 [INFO]   Saved: outputs/accounts/ACC-7290EEFF/v1/account_memo.json
+2026-03-03 17:53:06,758 [INFO]   Saved: outputs/accounts/ACC-7290EEFF/v1/agent_spec.json
+2026-03-03 17:53:06,759 [INFO]   Saved: outputs/accounts/ACC-7290EEFF/v1/task.json
+2026-03-03 17:53:06,759 [INFO] [A] DONE ACC-7290EEFF (Fieldpoint. No special constraints)
+2026-03-03 17:53:06,759 [INFO] [A] demo_003_blaze_guard.txt
+2026-03-03 17:53:06,760 [INFO]   Saved: outputs/accounts/ACC-6F45A94E/v1/account_memo.json
+2026-03-03 17:53:06,795 [INFO]   Saved: outputs/accounts/ACC-6F45A94E/v1/agent_spec.json
+2026-03-03 17:53:06,796 [INFO]   Saved: outputs/accounts/ACC-6F45A94E/v1/task.json
+2026-03-03 17:53:06,797 [INFO] [A] DONE ACC-6F45A94E (Blaze Guard Fire Services)
+2026-03-03 17:53:06,797 [INFO] [A] demo_004_integrity_fire.txt
+2026-03-03 17:53:06,798 [INFO]   Saved: outputs/accounts/ACC-5C9091C8/v1/account_memo.json
+2026-03-03 17:53:06,799 [INFO]   Saved: outputs/accounts/ACC-5C9091C8/v1/agent_spec.json
+2026-03-03 17:53:06,799 [INFO]   Saved: outputs/accounts/ACC-5C9091C8/v1/task.json
+2026-03-03 17:53:06,799 [INFO] [A] DONE ACC-5C9091C8 (Integrity Fire)
+2026-03-03 17:53:06,800 [INFO] [A] demo_005_sentinel_hvac.txt
+2026-03-03 17:53:06,801 [INFO]   Saved: outputs/accounts/ACC-CD4AE90D/v1/account_memo.json
+2026-03-03 17:53:06,802 [INFO]   Saved: outputs/accounts/ACC-CD4AE90D/v1/agent_spec.json
+2026-03-03 17:53:06,803 [INFO]   Saved: outputs/accounts/ACC-CD4AE90D/v1/task.json
+2026-03-03 17:53:06,803 [INFO] [A] DONE ACC-CD4AE90D (Sentinel HVAC and Fire)
+2026-03-03 17:53:06,803 [INFO] [B] onboard_001_peak_fire.txt
+2026-03-03 17:53:06,805 [INFO]   Saved: outputs/accounts/ACC-E5431F80/v2/account_memo.json
+2026-03-03 17:53:06,806 [INFO]   Saved: outputs/accounts/ACC-E5431F80/v2/agent_spec.json
+2026-03-03 17:53:06,807 [INFO]   Saved: outputs/accounts/ACC-E5431F80/v2/changes.json
+2026-03-03 17:53:06,807 [INFO]   Saved: changelog/ACC-E5431F80_changes.json
+2026-03-03 17:53:06,808 [INFO]   Saved: outputs/accounts/ACC-E5431F80/v1/task.json
+2026-03-03 17:53:06,808 [INFO] [B] DONE ACC-E5431F80 (Peak Fire Protection)
+2026-03-03 17:53:06,808 [INFO] [B] onboard_002_guardian_alarm.txt
+2026-03-03 17:53:06,809 [WARNING]   No v1 found for ACC-A5E8D578
+2026-03-03 17:53:06,810 [INFO]   Saved: outputs/accounts/ACC-A5E8D578/v2/account_memo.json
+2026-03-03 17:53:06,811 [INFO]   Saved: outputs/accounts/ACC-A5E8D578/v2/agent_spec.json
+2026-03-03 17:53:06,811 [INFO]   Saved: outputs/accounts/ACC-A5E8D578/v2/changes.json
+2026-03-03 17:53:06,812 [INFO]   Saved: changelog/ACC-A5E8D578_changes.json
+2026-03-03 17:53:06,813 [INFO] [B] DONE ACC-A5E8D578 (Denver's most trusted alarm company. Just add a professional tagline)
+2026-03-03 17:53:06,813 [INFO] [B] onboard_003_blaze_guard.txt
+2026-03-03 17:53:06,815 [INFO]   Saved: outputs/accounts/ACC-6F45A94E/v2/account_memo.json
+2026-03-03 17:53:06,816 [INFO]   Saved: outputs/accounts/ACC-6F45A94E/v2/agent_spec.json
+2026-03-03 17:53:06,816 [INFO]   Saved: outputs/accounts/ACC-6F45A94E/v2/changes.json
+2026-03-03 17:53:06,817 [INFO]   Saved: changelog/ACC-6F45A94E_changes.json
+2026-03-03 17:53:06,818 [INFO]   Saved: outputs/accounts/ACC-6F45A94E/v1/task.json
+2026-03-03 17:53:06,818 [INFO] [B] DONE ACC-6F45A94E (Blaze Guard Fire Services)
+2026-03-03 17:53:06,819 [INFO] [B] onboard_004_integrity_fire.txt
+2026-03-03 17:53:06,821 [INFO]   Saved: outputs/accounts/ACC-5C9091C8/v2/account_memo.json
+2026-03-03 17:53:06,822 [INFO]   Saved: outputs/accounts/ACC-5C9091C8/v2/agent_spec.json
+2026-03-03 17:53:06,824 [INFO]   Saved: outputs/accounts/ACC-5C9091C8/v2/changes.json
+2026-03-03 17:53:06,825 [INFO]   Saved: changelog/ACC-5C9091C8_changes.json
+2026-03-03 17:53:06,826 [INFO]   Saved: outputs/accounts/ACC-5C9091C8/v1/task.json
+2026-03-03 17:53:06,826 [INFO] [B] DONE ACC-5C9091C8 (Integrity Fire)
+2026-03-03 17:53:06,826 [INFO] [B] onboard_005_sentinel_hvac.txt
+2026-03-03 17:53:06,828 [INFO]   Saved: outputs/accounts/ACC-CD4AE90D/v2/account_memo.json
+2026-03-03 17:53:06,829 [INFO]   Saved: outputs/accounts/ACC-CD4AE90D/v2/agent_spec.json
+2026-03-03 17:53:06,830 [INFO]   Saved: outputs/accounts/ACC-CD4AE90D/v2/changes.json
+2026-03-03 17:53:06,831 [INFO]   Saved: changelog/ACC-CD4AE90D_changes.json
+2026-03-03 17:53:06,832 [INFO]   Saved: outputs/accounts/ACC-CD4AE90D/v1/task.json
+2026-03-03 17:53:06,832 [INFO] [B] DONE ACC-CD4AE90D (Sentinel HVAC and Fire)
+2026-03-03 17:53:06,832 [INFO]   Saved: outputs/run_summary.json

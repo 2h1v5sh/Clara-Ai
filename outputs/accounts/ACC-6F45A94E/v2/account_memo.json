@@ -1,0 +1,42 @@
+{
+  "account_id": "ACC-6F45A94E",
+  "source": "demo",
+  "version": "v2",
+  "extracted_at": "2026-03-03T17:53:06.760251+00:00",
+  "source_file": "demo_003_blaze_guard.txt",
+  "company_name": "Blaze Guard Fire Services",
+  "business_hours": {
+    "days": "Monday through Friday",
+    "start": "7am",
+    "end": "7pm",
+    "timezone": "Central"
+  },
+  "office_address": null,
+  "services_supported": [
+    "fire suppression",
+    "extinguisher"
+  ],
+  "emergency_definition": [
+    "fire suppression",
+    "emergency"
+  ],
+  "emergency_routing_rules": {
+    "emergency": [
+      "312-777-8800",
+      "312-777-8801",
+      "312-777-8899"
+    ],
+    "non_emergency": null
+  },
+  "non_emergency_routing_rules": "Collect details and schedule callback during business hours",
+  "call_transfer_rules": {
+    "timeout_seconds": 60,
+    "retries": 1,
+    "message_on_fail": "I was unable to reach our on-call team. Please stay on the line and I will make sure someone follows up with you immediately."
+  },
+  "integration_constraints": [],
+  "after_hours_flow_summary": null,
+  "office_hours_flow_summary": null,
+  "questions_or_unknowns": [],
+  "notes": "v2 merged from demo + onboarding: onboard_003_blaze_guard.txt"
+}

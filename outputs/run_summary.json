@@ -1,0 +1,58 @@
+{
+  "run_at": "2026-03-03T17:53:06.832169+00:00",
+  "pipeline_a": [
+    {
+      "file": "demo_001_peak_fire.txt",
+      "account_id": "ACC-E5431F80",
+      "status": "ok"
+    },
+    {
+      "file": "demo_002_guardian_alarm.txt",
+      "account_id": "ACC-7290EEFF",
+      "status": "ok"
+    },
+    {
+      "file": "demo_003_blaze_guard.txt",
+      "account_id": "ACC-6F45A94E",
+      "status": "ok"
+    },
+    {
+      "file": "demo_004_integrity_fire.txt",
+      "account_id": "ACC-5C9091C8",
+      "status": "ok"
+    },
+    {
+      "file": "demo_005_sentinel_hvac.txt",
+      "account_id": "ACC-CD4AE90D",
+      "status": "ok"
+    }
+  ],
+  "pipeline_b": [
+    {
+      "file": "onboard_001_peak_fire.txt",
+      "account_id": "ACC-E5431F80",
+      "status": "ok"
+    },
+    {
+      "file": "onboard_002_guardian_alarm.txt",
+      "account_id": "ACC-A5E8D578",
+      "status": "ok"
+    },
+    {
+      "file": "onboard_003_blaze_guard.txt",
+      "account_id": "ACC-6F45A94E",
+      "status": "ok"
+    },
+    {
+      "file": "onboard_004_integrity_fire.txt",
+      "account_id": "ACC-5C9091C8",
+      "status": "ok"
+    },
+    {
+      "file": "onboard_005_sentinel_hvac.txt",
+      "account_id": "ACC-CD4AE90D",
+      "status": "ok"
+    }
+  ],
+  "errors": []
+}

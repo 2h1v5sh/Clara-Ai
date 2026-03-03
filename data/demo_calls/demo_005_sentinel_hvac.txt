@@ -1,0 +1,15 @@
+[Demo Call - Sentinel HVAC and Fire]
+Sales Rep: Tell me about Sentinel.
+Carlos Vega: Sentinel HVAC and Fire out of Phoenix Arizona. We do commercial HVAC, fire alarm monitoring, and suppression system maintenance.
+Sales Rep: Business hours?
+Carlos: Monday through Friday 7am to 4pm Arizona time. Arizona does not observe daylight saving, so that is MST year round.
+Sales Rep: Emergency protocols?
+Carlos: HVAC emergencies are facilities calls, not life safety. Fire suppression failures and alarm activations are the real emergencies. On-call number is 602-444-7777.
+Sales Rep: Backup?
+Carlos: Second line is 602-444-7778. If both fail, Clara should take a message and text our dispatch email.
+Sales Rep: Address?
+Carlos: 2200 East Camelback Road Suite 100 Phoenix AZ 85016.
+Sales Rep: Software?
+Carlos: We use ServiceMax. No special constraints for job creation.
+Carlos: HVAC after hours calls should go to voicemail, only fire emergencies get live routing. Can Clara do that?
+Sales Rep: Yes absolutely, Clara distinguishes call types and routes accordingly.

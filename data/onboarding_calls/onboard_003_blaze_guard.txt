@@ -1,0 +1,16 @@
+[Onboarding Call - Blaze Guard Fire Services]
+Specialist: Tom, let us lock in your Blaze Guard configuration.
+Tom Wilder: Great.
+Specialist: Hours: Monday through Saturday 7am to 7pm Central?
+Tom: Change that to Monday through Friday 7am to 6pm. We reduced Saturday to emergency only.
+Specialist: Emergency: active fire suppression discharge, hood failure, missing or discharged extinguisher?
+Tom: Add grease fire indicator -- if a caller reports smell of burning grease from kitchen duct, treat as emergency.
+Specialist: Primary contact Tom at 312-777-8800?
+Tom: Yes but I want a 30 second timeout not 2 minutes. If I do not pick up in 30 seconds escalate to Rachel.
+Specialist: Rachel at 312-777-8801?
+Tom: Yes. New addition: if both fail, Clara should notify our emergency pager at 312-777-8899.
+Specialist: Any software now?
+Tom: We just started using Jobber. No constraints on ticket creation.
+Specialist: After hours non-emergency?
+Tom: Collect name, phone, restaurant name and address. We need the restaurant name specifically.
+Specialist: Got it.

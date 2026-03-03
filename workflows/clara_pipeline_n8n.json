@@ -1,0 +1,198 @@
+{
+  "name": "Clara Answers - Full Pipeline",
+  "nodes": [
+    {
+      "id": "webhook-a",
+      "name": "Webhook: Demo Call Input",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 1,
+      "position": [
+        100,
+        300
+      ],
+      "parameters": {
+        "path": "pipeline-a",
+        "httpMethod": "POST",
+        "responseMode": "responseNode"
+      }
+    },
+    {
+      "id": "exec-a",
+      "name": "Run Pipeline A",
+      "type": "n8n-nodes-base.executeCommand",
+      "typeVersion": 1,
+      "position": [
+        400,
+        300
+      ],
+      "parameters": {
+        "command": "cd /app/clara-pipeline && python3 scripts/pipeline.py --demo /data/input/$(transcript_path)"
+      }
+    },
+    {
+      "id": "webhook-b",
+      "name": "Webhook: Onboarding Input",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 1,
+      "position": [
+        100,
+        600
+      ],
+      "parameters": {
+        "path": "pipeline-b",
+        "httpMethod": "POST",
+        "responseMode": "responseNode"
+      }
+    },
+    {
+      "id": "exec-b",
+      "name": "Run Pipeline B",
+      "type": "n8n-nodes-base.executeCommand",
+      "typeVersion": 1,
+      "position": [
+        400,
+        600
+      ],
+      "parameters": {
+        "command": "cd /app/clara-pipeline && python3 scripts/pipeline.py --onboard /data/input/$(transcript_path)"
+      }
+    },
+    {
+      "id": "webhook-all",
+      "name": "Webhook: Batch Run",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 1,
+      "position": [
+        100,
+        900
+      ],
+      "parameters": {
+        "path": "run-all",
+        "httpMethod": "POST",
+        "responseMode": "responseNode"
+      }
+    },
+    {
+      "id": "exec-all",
+      "name": "Run Full Batch",
+      "type": "n8n-nodes-base.executeCommand",
+      "typeVersion": 1,
+      "position": [
+        400,
+        900
+      ],
+      "parameters": {
+        "command": "cd /app/clara-pipeline && python3 scripts/pipeline.py --all"
+      }
+    },
+    {
+      "id": "parse",
+      "name": "Parse Output",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        700,
+        600
+      ],
+      "parameters": {
+        "jsCode": "return [{json:{status:\"ok\",output:$input.first().json.stdout,ts:new Date().toISOString()}}];"
+      }
+    },
+    {
+      "id": "respond",
+      "name": "Respond",
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1,
+      "position": [
+        900,
+        600
+      ],
+      "parameters": {
+        "respondWith": "json",
+        "responseBody": "=$json"
+      }
+    }
+  ],
+  "connections": {
+    "Webhook: Demo Call Input": {
+      "main": [
+        [
+          {
+            "node": "Run Pipeline A",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Webhook: Onboarding Input": {
+      "main": [
+        [
+          {
+            "node": "Run Pipeline B",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Webhook: Batch Run": {
+      "main": [
+        [
+          {
+            "node": "Run Full Batch",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Run Pipeline A": {
+      "main": [
+        [
+          {
+            "node": "Parse Output",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Run Pipeline B": {
+      "main": [
+        [
+          {
+            "node": "Parse Output",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Run Full Batch": {
+      "main": [
+        [
+          {
+            "node": "Parse Output",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Parse Output": {
+      "main": [
+        [
+          {
+            "node": "Respond",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  }
+}

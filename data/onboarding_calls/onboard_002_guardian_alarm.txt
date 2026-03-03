@@ -1,0 +1,15 @@
+[Onboarding Call - Guardian Alarm Systems]
+Specialist: Confirming Guardian Alarm configuration.
+Janet Ross: Yes let us go through it.
+Specialist: Hours: Monday through Friday 8am to 6pm, Saturday 9am to 2pm Mountain Time?
+Janet: Correct. One change -- Friday closes at 5pm not 6pm. Our team ends earlier Fridays.
+Specialist: Emergency routing: dispatcher Mike at 720-555-0101, manager Sarah at 720-555-0102?
+Janet: Add a third escalation: our CEO direct at 720-555-0103 for major incidents only. Clara should only call that number if Mike and Sarah both fail.
+Specialist: Transfer timeout?
+Janet: 60 seconds is fine.
+Specialist: Fieldpoint integration?
+Janet: We decided to add a constraint: do not log any alarm activation tickets automatically. Our monitoring center does that, duplicate entries cause billing issues.
+Specialist: Noted. After hours non-emergency?
+Janet: Collect name, phone, and a brief description of the issue. Confirm we will call back first thing next business day.
+Specialist: Anything else?
+Janet: Clara's greeting should mention we are Denver's most trusted alarm company. Just add a professional tagline.
